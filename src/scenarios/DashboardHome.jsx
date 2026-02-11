@@ -30,7 +30,7 @@ const DashboardHome = () => {
 
     const stats = [
         { label: 'Total Tests Run', value: '1,284', icon: Activity, color: 'text-blue-500' },
-        { label: 'Sandbox Active', value: '7/7', icon: Server, color: 'text-green-500' },
+        { label: 'Sandbox Active', value: 'Yes', icon: Server, color: 'text-green-500' },
         { label: 'Avg. Latency', value: '84ms', icon: Clock, color: 'text-purple-500' },
     ];
 
